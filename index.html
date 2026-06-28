@@ -730,7 +730,7 @@
           <div class="time-main shimmer-gold">02:00</div>
           <div class="time-suffix">hs</div>
         </div>
-        <button class="btn btn-outline" onclick="downloadCalendarInvite()">📆 Agendar en mi calendario</button>
+        <button class="btn btn-outline" onclick="addToCalendar()">📆 Agendar en mi calendario</button>
       </div>
     </div>
     <div class="section-deco-bottom"></div>
@@ -1095,16 +1095,9 @@ function initNavDots() {
 function scrollToSection(id) { const el = document.getElementById(id); if (el) el.scrollIntoView({ behavior:'smooth' }); }
 
 // ===== CALENDAR =====
-function downloadCalendarInvite() {
-  const icsContent = `BEGIN:VCALENDAR\nVERSION:2.0\nCALSCALE:GREGORIAN\nMETHOD:PUBLISH\nBEGIN:VEVENT\nSUMMARY:18 Años de Santy\nDTSTART:20260812T210000\nDTEND:20260813T030000\nDESCRIPTION:Festejo de 18 años de Santiago - El Marquéz, Adolfo Calle 1910, Villa Nueva, Guaymallén, Mendoza\nLOCATION:Adolfo Calle 1910, Villa Nueva, Guaymallén, Mendoza, Argentina\nEND:VEVENT\nEND:VCALENDAR`;
-  const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
-  const link = document.createElement('a');
-  link.href = URL.createObjectURL(blob);
-  link.download = '18-anos-de-santy.ics';
-  document.body.appendChild(link);
-  link.click();
-  document.body.removeChild(link);
-  URL.revokeObjectURL(link.href);
+function addToCalendar() {
+  const url = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent('18 Años de Santy')}&dates=20260812T210000/20260813T030000&details=${encodeURIComponent('Festejo de 18 años de Santiago - El Marquéz, Adolfo Calle 1910, Villa Nueva, Guaymallén, Mendoza')}&location=${encodeURIComponent('Adolfo Calle 1910, Villa Nueva, Guaymallén, Mendoza, Argentina')}`;
+  window.open(url, '_blank');
 }
 
 // ===== RSVP =====
