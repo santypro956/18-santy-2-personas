@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>18 Años de Santy – 12 Agosto 2026</title>
+<meta property="og:title" content="¡Cumple 18 Santy! Te invito a mi fiesta 🎉">
+<meta property="og:description" content="Miércoles 12 de agosto · 21:00 hs · El Marquéz, Guaymallén, Mendoza">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --black: #080808;
+    --silver: #C0C0C0;
+    --silver-bright: #E8E8E8;
+    --silver-dim: #6B6B6B;
+    --white: #FFFFFF;
+    --gold: #D4AF37;
+    --gold-bright: #F0D060;
+    --gold-dim: #8B7200;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; background: var(--black); color: var(--white); overflow-x: hidden; }
+
+  /* ===== ANIMATIONS ===== */
+  @keyframes shimmer { 0% { background-position: -200% center; } 100% { background-position: 200% center; } }
+  @keyframes shimmerGold { 0% { background-position: -200% center; } 100% { background-position: 200% center; } }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+  @keyframes float2 { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-16px) rotate(2deg); } }
+  @keyframes fadeInUp { from { opacity:0; transform:translateY(32px); } to { opacity:1; transform:translateY(0); } }
+  @keyframes sparkle { 0%,100% { opacity:0.15; transform:scale(0.6); } 50% { opacity:1; transform:scale(1.4); } }
+  @keyframes starTwinkle {
+    0%,100% { opacity:0.1; transform:scale(0.5) rotate(0deg); }
+    25% { opacity:0.8; transform:scale(1.3) rotate(45deg); }
+    50% { opacity:0.4; transform:scale(0.8) rotate(90deg); }
+    75% { opacity:1; transform:scale(1.5) rotate(135deg); }
+  }
+  @keyframes starGlow {
+    0%,100% { opacity:0; box-shadow:0 0 0px rgba(255,255,255,0); }
+    50% { opacity:1; box-shadow:0 0 6px 2px rgba(255,255,255,0.6), 0 0 12px 4px rgba(212,175,55,0.3); }
+  }
+  @keyframes confettiFall { 0% { transform: translateY(-20px) rotate(0deg); opacity:1; } 100% { transform: translateY(110vh) rotate(720deg); opacity:0; } }
+  @keyframes pulse-ring { 0% { transform: scale(1); opacity:0.6; } 100% { transform: scale(1.8); opacity:0; } }
+  @keyframes orbitSpin { 0% { transform: rotate(0deg) translateX(28px) rotate(0deg); } 100% { transform: rotate(360deg) translateX(28px) rotate(-360deg); } }
+  @keyframes glitterFloat {
+    0%   { transform: translateY(0px)   rotate(0deg)   scale(1);   opacity:0; }
+    10%  { opacity: 1; }
+    50%  { transform: translateY(-28px) rotate(90deg)  scale(0.85); opacity:0.9; }
+    90%  { opacity: 0.7; }
+    100% { transform: translateY(-58px) rotate(200deg) scale(0.3); opacity:0; }
+  }
+  @keyframes glitterDrift {
+    0%   { transform: translate(0px, 0px)   rotate(0deg)   scale(1);    opacity:0; }
+    12%  { opacity: 1; }
+    40%  { transform: translate(18px,-20px)  rotate(120deg) scale(1.1); opacity:1; }
+    75%  { transform: translate(-10px,-42px) rotate(240deg) scale(0.7); opacity:0.7; }
+    100% { transform: translate(8px, -65px)  rotate(360deg) scale(0.2); opacity:0; }
+  }
+  @keyframes dotFloat {
+    0%,100% { transform: translateY(0px)   scale(1);    opacity:0.2; }
+    25%      { transform: translateY(-10px) scale(1.3);  opacity:1; }
+    50%      { transform: translateY(-18px) scale(0.9);  opacity:0.7; }
+    75%      { transform: translateY(-8px)  scale(1.15); opacity:0.9; }
+  }
+  @keyframes driftAcross {
+    0% { transform: translateX(-10px) translateY(0) rotate(0deg); opacity: 0; }
+    15% { opacity: 1; }
+    85% { opacity: 0.7; }
+    100% { transform: translateX(120px) translateY(-30px) rotate(360deg); opacity: 0; }
+  }
+  @keyframes borderShimmer {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  @keyframes countUp { from { opacity:0; transform:scale(0.9); } to { opacity:1; transform:scale(1); } }
+
+  /* ===== SHIMMER TEXT ===== */
+  .shimmer-text {
+    background: linear-gradient(90deg, var(--silver-dim) 0%, var(--silver-bright) 30%, #fff 50%, var(--silver-bright) 70%, var(--silver-dim) 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmer 3.5s linear infinite;
+  }
+  .shimmer-gold {
+    background: linear-gradient(90deg, var(--gold-dim) 0%, var(--gold) 25%, var(--gold-bright) 50%, var(--gold) 75%, var(--gold-dim) 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmerGold 3s linear infinite;
+  }
+
+  /* ===== PARTY DETAILS CANVAS (fixed, all sections) ===== */
+  #partyCanvas {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    overflow: hidden;
+  }
+  .party-star {
+    position: absolute;
+    pointer-events: none;
+  }
+  .party-star.cross {
+    width: 10px; height: 10px;
+    animation: starTwinkle ease-in-out infinite;
+  }
+  .party-star.cross::before, .party-star.cross::after {
+    content: '';
+    position: absolute;
+    border-radius: 2px;
+    background: currentColor;
+  }
+  .party-star.cross::before { width: 100%; height: 2px; top: 50%; left: 0; transform: translateY(-50%); }
+  .party-star.cross::after  { width: 2px; height: 100%; left: 50%; top: 0; transform: translateX(-50%); }
+
+  .party-star.dot {
+    border-radius: 50%;
+    animation: starGlow ease-in-out infinite, dotFloat ease-in-out infinite;
+  }
+  .party-star.diamond {
+    animation: starTwinkle ease-in-out infinite;
+    transform-origin: center;
+  }
+
+  /* ===== GLITTER FLOATING PARTICLES ===== */
+  .glitter-piece {
+    position: absolute;
+    pointer-events: none;
+    animation: glitterFloat ease-in-out infinite;
+  }
+  .glitter-piece.drift {
+    animation: glitterDrift ease-in-out infinite;
+  }
+
+  /* ===== CONFETTI ===== */
+  .confetti-container {
+    position: fixed; top:0; left:0; width:100%; height:100%;
+    pointer-events: none; z-index: 0; overflow: hidden;
+  }
+  .confetti-piece {
+    position: absolute; width:8px; height:8px;
+    border-radius:50%; animation: confettiFall linear infinite; opacity:0;
+  }
+
+  /* ===== SECTIONS ===== */
+  section {
+    position: relative; min-height:100vh;
+    display: flex; flex-direction:column;
+    align-items:center; justify-content:center;
+    padding: 60px 24px; overflow: hidden;
+  }
+  section::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse at center, rgba(192,192,192,0.03) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  /* ===== SECTION DECORATIVE BORDER ===== */
+  .section-deco-top {
+    position: absolute; top:0; left:0; right:0; height:2px;
+    background: linear-gradient(90deg,
+      transparent 0%, rgba(212,175,55,0.0) 5%,
+      rgba(192,192,192,0.4) 20%, rgba(212,175,55,0.6) 35%,
+      rgba(255,255,255,0.5) 50%, rgba(212,175,55,0.6) 65%,
+      rgba(192,192,192,0.4) 80%, rgba(212,175,55,0.0) 95%, transparent 100%);
+    background-size: 200% 100%;
+    animation: borderShimmer 4s ease infinite;
+  }
+  .section-deco-bottom {
+    position: absolute; bottom:0; left:0; right:0; height:1px;
+    background: linear-gradient(90deg, transparent, rgba(192,192,192,0.15), transparent);
+  }
+
+  /* ===== COVER ===== */
+  #cover-screen { background: #080808; text-align:center; }
+  .cover-bg {
+    position: absolute; inset:0;
+    background:
+      radial-gradient(ellipse 80% 60% at 50% 100%, rgba(192,192,192,0.06) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 40% at 20% 20%, rgba(212,175,55,0.05) 0%, transparent 60%),
+      radial-gradient(ellipse 40% 40% at 80% 80%, rgba(192,192,192,0.05) 0%, transparent 60%),
+      radial-gradient(ellipse 60% 40% at 50% 50%, rgba(212,175,55,0.02) 0%, transparent 70%);
+  }
+
+  /* ===== BALLOONS ===== */
+  .balloons { position:absolute; top:0; left:0; right:0; height:100%; pointer-events:none; z-index:2; }
+  .balloon { position:absolute; display:flex; flex-direction:column; align-items:center; }
+  .balloon-body {
+    width:52px; height:64px;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    position:relative;
+  }
+  .balloon-body::before {
+    content:'';
+    position:absolute;
+    top: 14px; left: 12px;
+    width: 10px; height: 16px;
+    background: rgba(255,255,255,0.25);
+    border-radius: 50%;
+    transform: rotate(-30deg);
+  }
+  .balloon-body::after {
+    content:'';
+    position:absolute; bottom:-4px; left:50%;
+    transform:translateX(-50%);
+    width:6px; height:6px;
+    border-radius:50%; background:inherit; filter:brightness(0.6);
+  }
+  .balloon-string { width:1px; height:80px; background:rgba(192,192,192,0.35); }
+  .b1 { top:-10px; left:4%;   animation:float 4.2s ease-in-out infinite; }
+  .b1 .balloon-body { background: radial-gradient(135deg, #E8E8E8 0%, #9A9A9A 60%, #6B6B6B 100%); }
+  .b2 { top:-20px; left:10%;  animation:float2 5s ease-in-out infinite 0.5s; }
+  .b2 .balloon-body { width:42px;height:52px; background: radial-gradient(135deg, #fff 0%, #C0C0C0 60%, #808080 100%); }
+  .b3 { top:-5px;  left:17%;  animation:float 3.8s ease-in-out infinite 1s; }
+  .b3 .balloon-body { width:60px;height:72px; background: radial-gradient(135deg, #F5F5F5 0%, #A8A8A8 55%, #707070 100%); }
+  .b4 { top:-15px; right:4%;  animation:float2 4.5s ease-in-out infinite 0.3s; }
+  .b4 .balloon-body { background: radial-gradient(135deg, #E8E8E8 0%, #9A9A9A 60%, #6B6B6B 100%); }
+  .b5 { top:-25px; right:10%; animation:float 5.2s ease-in-out infinite 0.8s; }
+  .b5 .balloon-body { width:44px;height:54px; background: radial-gradient(135deg, #D4AF37 0%, #B8960C 55%, #8B7200 100%); }
+  .b6 { top:-8px;  right:17%; animation:float2 4s ease-in-out infinite 1.5s; }
+  .b6 .balloon-body { width:56px;height:68px; background: radial-gradient(135deg, #fff 0%, #C8C8C8 55%, #888 100%); }
+  .b7 { top:20px;  left:1%;   animation:float 6s ease-in-out infinite 2s; }
+  .b7 .balloon-body { width:38px;height:46px; background: radial-gradient(135deg, #E0E0E0 0%, #A0A0A0 60%, #707070 100%); }
+  .b8 { top:10px;  right:1%;  animation:float2 5.5s ease-in-out infinite 0.2s; }
+  .b8 .balloon-body { width:40px;height:50px; background: radial-gradient(135deg, #D4AF37 0%, #B09000 55%, #8B7200 100%); }
+
+  /* ===== STARS (cover + farewell) ===== */
+  .stars { position:absolute; inset:0; pointer-events:none; }
+  .star { position:absolute; border-radius:50%; background:white; animation: sparkle ease-in-out infinite; }
+
+  /* ===== COVER CONTENT ===== */
+  .cover-content {
+    position:relative; z-index:3;
+    max-width:420px; text-align:center;
+    animation: fadeInUp 1.2s ease both;
+    padding: 0 16px;
+  }
+  .cover-eyebrow {
+    font-size:10px; font-weight:500;
+    letter-spacing:0.3em; text-transform:uppercase;
+    color: #ffffff; margin-bottom:16px;
+  }
+  .cover-title-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .cover-title {
+    font-family:'Playfair Display',serif;
+    font-size:clamp(28px,8vw,48px);
+    font-weight:700; line-height:1.05;
+    margin-bottom:10px;
+    white-space: nowrap;
+    letter-spacing:-0.01em;
+  }
+  .cover-subtitle {
+    font-family:'Playfair Display',serif;
+    font-size:clamp(15px,4.2vw,22px);
+    font-weight:400; font-style:italic;
+    color:#ffffff; margin-bottom:14px;
+  }
+  .cover-tagline {
+    font-size:clamp(13px,3.5vw,15px); font-weight:300;
+    color:#ffffff; line-height:1.6;
+    max-width:360px; margin:0 auto 24px;
+  }
+
+  /* ===== INVITACION 2 PERSONAS ===== */
+  .invite-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 auto 12px;
+    padding: 9px 22px;
+    border: 1px solid rgba(212,175,55,0.5);
+    border-radius: 100px;
+    background: linear-gradient(135deg, #D4AF37 0%, #F0D060 60%, #D4AF37 100%);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 0 16px rgba(212,175,55,0.35);
+  }
+  .invite-badge::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+    background-size: 200% 100%;
+    animation: borderShimmer 3s ease infinite;
+  }
+  .invite-badge-icon { font-size: 15px; }
+  .invite-badge-text {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #1a1200;
+  }
+  .invite-badge-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: #1a1200;
+    -webkit-text-fill-color: #1a1200;
+    background: none;
+  }
+
+  .divider {
+    width:60px; height:1px;
+    background: linear-gradient(90deg, transparent, var(--silver), transparent);
+    margin: 0 auto 20px;
+  }
+  .divider-gold {
+    width:60px; height:1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 0 auto 20px;
+  }
+
+  /* ===== COUNTDOWN ===== */
+  .countdown-wrap {
+    display:flex; gap:clamp(6px,2vw,20px);
+    justify-content:center; margin-bottom:20px;
+    animation: fadeInUp 1.4s ease both;
+  }
+  .cd-unit { display:flex; flex-direction:column; align-items:center; gap:8px; }
+  .cd-num {
+    font-family:'Playfair Display',serif;
+    font-size:clamp(28px,6vw,58px); font-weight:700; line-height:1;
+    width:clamp(58px,13vw,94px); height:clamp(58px,13vw,94px);
+    display:flex; align-items:center; justify-content:center;
+    background: linear-gradient(145deg, rgba(192,192,192,0.12), rgba(192,192,192,0.04));
+    border:1px solid rgba(192,192,192,0.2);
+    border-radius:12px; position:relative; overflow:hidden;
+  }
+  #cd-days {
+    font-size:clamp(22px,5vw,50px);
+    width:clamp(72px,16vw,110px); height:clamp(58px,13vw,94px);
+    color: var(--white);
+    -webkit-text-fill-color: var(--white);
+  }
+  .cd-num::before {
+    content:''; position:absolute; top:0;left:0;right:0; height:1px;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.25), transparent);
+  }
+  .cd-label { font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:#ffffff; }
+  .cd-sep {
+    font-family:'Playfair Display',serif;
+    font-size:clamp(28px,6vw,58px); font-weight:300;
+    color:#ffffff;
+    line-height:clamp(58px,13vw,94px);
+    padding-bottom:24px;
+  }
+
+  /* ===== BUTTONS ===== */
+  .btn {
+    display:inline-flex; align-items:center; gap:8px;
+    padding:14px 32px; border-radius:4px;
+    font-family:'Inter',sans-serif; font-size:13px;
+    font-weight:500; letter-spacing:0.1em; text-transform:uppercase;
+    cursor:pointer; transition:all 0.3s ease;
+    text-decoration:none; border:none; position:relative; overflow:hidden;
+  }
+  .btn::after {
+    content:''; position:absolute; inset:0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, transparent 60%);
+    opacity:0; transition:opacity 0.3s;
+  }
+  .btn:hover::after { opacity:1; }
+  .btn-primary {
+    background: linear-gradient(135deg, #C0C0C0 0%, #E8E8E8 50%, #C0C0C0 100%);
+    color:var(--black);
+    box-shadow: 0 0 20px rgba(192,192,192,0.3), inset 0 1px 0 rgba(255,255,255,0.5);
+  }
+  .btn-primary:hover { transform:translateY(-2px); box-shadow:0 4px 30px rgba(192,192,192,0.5); }
+  .btn-outline {
+    background:transparent; color:var(--silver);
+    border:1px solid rgba(192,192,192,0.35);
+  }
+  .btn-outline:hover { background:rgba(192,192,192,0.08); border-color:rgba(192,192,192,0.6); color:var(--white); transform:translateY(-1px); }
+  .btn-gold {
+    background: linear-gradient(135deg, #D4AF37 0%, #F0D060 50%, #D4AF37 100%);
+    color:#1a1200;
+    box-shadow: 0 0 20px rgba(212,175,55,0.3);
+  }
+  .btn-gold:hover { transform:translateY(-2px); box-shadow:0 4px 30px rgba(212,175,55,0.5); }
+
+  /* ===== SECTION COMMON ===== */
+  .section-inner { position:relative; z-index:3; width:100%; max-width:680px; }
+  .section-eyebrow {
+    font-size:10px; font-weight:500;
+    letter-spacing:0.35em; text-transform:uppercase;
+    color:var(--silver-dim); margin-bottom:12px;
+    display:flex; align-items:center; gap:12px;
+  }
+  .section-eyebrow::before { content:''; flex:1; height:1px; background: linear-gradient(90deg, transparent, rgba(192,192,192,0.25)); }
+  .section-eyebrow::after  { content:''; flex:1; height:1px; background: linear-gradient(90deg, rgba(192,192,192,0.25), transparent); }
+  .section-title {
+    font-family:'Playfair Display',serif;
+    font-size:clamp(28px,5vw,48px);
+    font-weight:600; text-align:center; margin-bottom:16px;
+  }
+  .section-text {
+    font-size:15px; font-weight:300;
+    color:var(--silver-dim); line-height:1.8;
+    text-align:center; max-width:520px; margin:0 auto 36px;
+  }
+
+  /* ===== SECTION DECORATION DIAMONDS ===== */
+  .sec-deco {
+    position:absolute; pointer-events:none;
+    display:flex; align-items:center; justify-content:center;
+    opacity:0.35;
+  }
+  .sec-deco svg { display:block; }
+
+  /* ===== DATETIME ===== */
+  #datetime { background: linear-gradient(180deg, #080808 0%, #0d0d0d 100%); }
+  .date-card {
+    background: linear-gradient(145deg, rgba(192,192,192,0.07) 0%, rgba(192,192,192,0.02) 100%);
+    border:1px solid rgba(192,192,192,0.18);
+    border-radius:4px; padding:40px 48px; text-align:center;
+    position:relative; overflow:hidden;
+  }
+  .date-card::before {
+    content:''; position:absolute; top:0;left:0;right:0; height:1px;
+    background: linear-gradient(90deg, transparent, rgba(192,192,192,0.5), rgba(212,175,55,0.4), rgba(192,192,192,0.5), transparent);
+    background-size: 200% 100%; animation: borderShimmer 4s ease infinite;
+  }
+  .date-card::after {
+    content:''; position:absolute; bottom:0;left:0;right:0; height:1px;
+    background: linear-gradient(90deg, transparent, rgba(192,192,192,0.2), transparent);
+  }
+  .date-corner {
+    position:absolute; width:16px; height:16px;
+    border-color: rgba(212,175,55,0.5);
+    border-style: solid;
+  }
+  .date-corner.tl { top:6px; left:6px; border-width:1px 0 0 1px; }
+  .date-corner.tr { top:6px; right:6px; border-width:1px 1px 0 0; }
+  .date-corner.bl { bottom:6px; left:6px; border-width:0 0 1px 1px; }
+  .date-corner.br { bottom:6px; right:6px; border-width:0 1px 1px 0; }
+  .date-main { font-family:'Playfair Display',serif; font-size:clamp(22px,4vw,36px); font-weight:600; margin-bottom:8px; }
+  .date-sub { font-size:13px; letter-spacing:0.15em; color:var(--silver-dim); margin-bottom:28px; }
+  .time-display { display:flex; align-items:center; justify-content:center; gap:16px; margin-bottom:32px; }
+  .time-main { font-family:'Playfair Display',serif; font-size:clamp(40px,8vw,72px); font-weight:700; line-height:1; }
+  .time-suffix { font-size:16px; color:var(--silver-dim); align-self:flex-end; margin-bottom:8px; }
+
+  /* ===== VENUE ===== */
+  #venue { background: linear-gradient(180deg, #0d0d0d 0%, #0a0a0a 100%); }
+  .venue-card {
+    background: linear-gradient(145deg, rgba(212,175,55,0.05) 0%, rgba(192,192,192,0.03) 100%);
+    border:1px solid rgba(212,175,55,0.18); border-radius:4px;
+    padding:40px 48px; text-align:center; position:relative; overflow:hidden;
+  }
+  .venue-card::before {
+    content:''; position:absolute; top:0;left:0;right:0; height:1px;
+    background: linear-gradient(90deg, transparent, rgba(212,175,55,0.7), transparent);
+    background-size: 200% 100%; animation: borderShimmer 4s ease infinite;
+  }
+  .venue-corner {
+    position:absolute; width:20px; height:20px;
+    border-color: rgba(212,175,55,0.4); border-style:solid;
+  }
+  .venue-corner.tl { top:8px;left:8px;   border-width:1px 0 0 1px; }
+  .venue-corner.tr { top:8px;right:8px;  border-width:1px 1px 0 0; }
+  .venue-corner.bl { bottom:8px;left:8px;  border-width:0 0 1px 1px; }
+  .venue-corner.br { bottom:8px;right:8px; border-width:0 1px 1px 0; }
+  .venue-name { font-family:'Playfair Display',serif; font-size:clamp(30px,6vw,52px); font-style:italic; font-weight:400; margin-bottom:12px; }
+  .venue-address { font-size:14px; color:var(--silver-dim); line-height:1.7; margin-bottom:32px; }
+
+  /* ===== RSVP ===== */
+  #rsvp { background: linear-gradient(180deg, #0a0a0a 0%, #0d0d0d 100%); }
+  .rsvp-modal {
+    display:none;
+    background: linear-gradient(145deg, #141414, #101010);
+    border:1px solid rgba(192,192,192,0.2);
+    border-radius:4px; padding:40px; margin-top:32px;
+    position:relative; animation: fadeInUp 0.4s ease both;
+  }
+  .rsvp-modal::before {
+    content:''; position:absolute; top:0;left:0;right:0; height:1px;
+    background: linear-gradient(90deg, transparent, rgba(192,192,192,0.4), rgba(212,175,55,0.3), rgba(192,192,192,0.4), transparent);
+    background-size: 200% 100%; animation: borderShimmer 4s ease infinite;
+  }
+  .rsvp-modal.active { display:block; }
+  .rsvp-options { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:24px; }
+  .rsvp-option {
+    padding:16px; border:1px solid rgba(192,192,192,0.15);
+    border-radius:4px; cursor:pointer; text-align:center;
+    font-size:14px; font-weight:400; color:var(--silver-dim);
+    transition:all 0.25s ease; background:transparent;
+    font-family:'Inter',sans-serif;
+  }
+  .rsvp-option:hover { border-color:rgba(192,192,192,0.4); color:var(--white); background:rgba(192,192,192,0.05); }
+  .rsvp-option.selected { border-color:var(--silver); color:var(--white); background:rgba(192,192,192,0.1); }
+  .rsvp-option .opt-icon { font-size:22px; display:block; margin-bottom:6px; }
+  .rsvp-field {
+    width:100%; background:rgba(255,255,255,0.04);
+    border:1px solid rgba(192,192,192,0.2); border-radius:2px;
+    padding:14px 18px; color:var(--white);
+    font-family:'Inter',sans-serif; font-size:14px; font-weight:300;
+    margin-bottom:16px; transition:border-color 0.25s; outline:none;
+  }
+  .rsvp-field::placeholder { color:var(--silver-dim); }
+  .rsvp-field:focus { border-color:rgba(192,192,192,0.5); }
+  .rsvp-confirmation { display:none; text-align:center; padding:32px; animation:fadeInUp 0.4s ease; }
+  .rsvp-confirmation.active { display:block; }
+  .rsvp-confirmation .conf-icon { font-size:40px; margin-bottom:16px; display:block; }
+  .rsvp-confirmation .conf-text { font-family:'Playfair Display',serif; font-size:22px; font-weight:400; color:var(--silver); }
+
+  /* ===== GIFTS ===== */
+  #gifts { background: linear-gradient(180deg, #0d0d0d 0%, #0a0a0a 100%); }
+  .gifts-reveal {
+    display:none;
+    background: linear-gradient(145deg, rgba(212,175,55,0.07), rgba(212,175,55,0.02));
+    border:1px solid rgba(212,175,55,0.25);
+    border-radius:4px; padding:32px 40px; margin-top:24px;
+    text-align:center; animation:fadeInUp 0.4s ease both; position:relative; overflow:hidden;
+  }
+  .gifts-reveal::before {
+    content:''; position:absolute; top:0;left:0;right:0; height:1px;
+    background: linear-gradient(90deg, transparent, rgba(212,175,55,0.8), transparent);
+    background-size: 200% 100%; animation: borderShimmer 3s ease infinite;
+  }
+  .gifts-reveal.active { display:block; }
+  .gift-label { font-size:11px; letter-spacing:0.25em; text-transform:uppercase; color:rgba(212,175,55,0.65); margin-bottom:6px; }
+  .gift-value { font-family:'Playfair Display',serif; font-size:22px; font-weight:400; color:var(--silver-bright); margin-bottom:16px; }
+  .gift-copy-btn {
+    display:inline-flex; align-items:center; gap:6px;
+    background:rgba(255,255,255,0.05); border:1px solid rgba(192,192,192,0.2);
+    border-radius:3px; padding:7px 14px; color:var(--silver-dim);
+    font-family:'Inter',sans-serif; font-size:12px; cursor:pointer;
+    transition:all 0.2s; margin-bottom:20px;
+  }
+  .gift-copy-btn:hover { border-color:rgba(192,192,192,0.5); color:var(--white); }
+  .gift-divider { width:40px; height:1px; background:rgba(212,175,55,0.3); margin:8px auto 20px; }
+
+  /* ===== MEMORIES ===== */
+  #memories { background: linear-gradient(180deg, #0a0a0a 0%, #0d0d0d 100%); }
+  .memories-card {
+    background: linear-gradient(145deg, rgba(192,192,192,0.05) 0%, rgba(212,175,55,0.03) 100%);
+    border:1px solid rgba(192,192,192,0.14); border-radius:4px;
+    padding:40px 48px; text-align:center; position:relative; overflow:hidden;
+  }
+  .memories-card::before {
+    content:''; position:absolute; top:0;left:0;right:0; height:1px;
+    background: linear-gradient(90deg, transparent, rgba(192,192,192,0.5), rgba(212,175,55,0.3), rgba(192,192,192,0.5), transparent);
+    background-size:200% 100%; animation:borderShimmer 4s ease infinite;
+  }
+
+  /* ===== FAREWELL ===== */
+  #farewell {
+    background: radial-gradient(ellipse 80% 80% at 50% 50%, rgba(192,192,192,0.04) 0%, #080808 70%);
+    text-align:center;
+  }
+  .farewell-content { position:relative; z-index:3; max-width:600px; animation:fadeInUp 0.8s ease both; }
+  .farewell-big {
+    font-family:'Playfair Display',serif;
+    font-size:clamp(48px,12vw,110px);
+    font-weight:700; line-height:0.9; margin-bottom:32px; letter-spacing:-0.02em;
+  }
+  .farewell-msg { font-size:clamp(15px,2.5vw,18px); font-weight:300; color:var(--silver-dim); line-height:1.8; margin-bottom:48px; }
+  .farewell-sig { font-family:'Playfair Display',serif; font-size:28px; font-style:italic; font-weight:400; color:var(--silver); margin-bottom:8px; }
+  .farewell-age { font-size:12px; letter-spacing:0.3em; text-transform:uppercase; color:var(--silver-dim); }
+
+  /* ===== MUSIC PLAYER ===== */
+  .music-player { position:fixed; bottom:24px; right:24px; z-index:100; display:flex; align-items:center; gap:10px; }
+  .music-btn {
+    width:44px; height:44px; border-radius:50%;
+    background:rgba(192,192,192,0.12); border:1px solid rgba(192,192,192,0.25);
+    color:var(--silver); font-size:18px; cursor:pointer;
+    display:flex; align-items:center; justify-content:center;
+    transition:all 0.3s; backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
+  }
+  .music-btn:hover { background:rgba(192,192,192,0.2); border-color:rgba(192,192,192,0.5); color:var(--white); }
+  .music-ring { position:absolute; inset:-4px; border-radius:50%; border:1px solid rgba(192,192,192,0.3); animation:pulse-ring 2s ease-out infinite; }
+  .music-btn.playing .music-ring { display:block; }
+  .music-btn:not(.playing) .music-ring { display:none; }
+  .music-label { font-size:11px; letter-spacing:0.1em; color:var(--silver-dim); background:rgba(8,8,8,0.8); border:1px solid rgba(192,192,192,0.1); border-radius:3px; padding:5px 10px; white-space:nowrap; backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); }
+
+  /* ===== SCROLL INDICATOR ===== */
+  .scroll-indicator { position:absolute; bottom:32px; left:50%; transform:translateX(-50%); z-index:3; display:flex; flex-direction:column; align-items:center; gap:6px; opacity:0.4; animation:float 2.5s ease-in-out infinite; }
+  .scroll-indicator span { font-size:10px; letter-spacing:0.2em; text-transform:uppercase; }
+  .scroll-arrow { width:1px; height:32px; background:linear-gradient(180deg, var(--silver), transparent); }
+
+  /* ===== NAV DOTS ===== */
+  .nav-dots { position:fixed; right:20px; top:50%; transform:translateY(-50%); z-index:99; display:flex; flex-direction:column; gap:8px; }
+  .nav-dot { width:6px; height:6px; border-radius:50%; background:rgba(192,192,192,0.25); cursor:pointer; transition:all 0.3s; }
+  .nav-dot.active { background:var(--silver); width:6px; height:18px; border-radius:3px; }
+
+  /* ===== SCROLL REVEAL ===== */
+  .reveal { opacity:0; transform:translateY(24px); transition:opacity 0.8s ease, transform 0.8s ease; }
+  .reveal.visible { opacity:1; transform:translateY(0); }
+
+  #main-content { display:none; }
+  #cover-screen { display:flex; }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width:600px) {
+    section { padding:48px 20px; }
+    .date-card, .venue-card, .rsvp-modal, .gifts-reveal, .memories-card { padding:28px 20px; }
+    .rsvp-options { grid-template-columns:1fr 1fr; }
+    .nav-dots { display:none; }
+    .music-label { display:none; }
+    .music-player { bottom:16px; right:16px; }
+    .b7,.b8 { display:none; }
+    .cd-sep { font-size:clamp(20px,5vw,40px); }
+  }
+  @media (max-width:380px) {
+    .rsvp-options { grid-template-columns:1fr; }
+    .b3,.b6 { display:none; }
+    .cd-sep { display:none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="confetti-container" id="confettiContainer"></div>
+<div id="partyCanvas"></div>
+
+<div class="music-player" id="musicPlayer" style="display:none;">
+  <div class="music-btn" id="musicBtn" onclick="toggleMusic()" title="Reproducir / Pausar música">
+    <div class="music-ring"></div>
+    <span id="musicIcon">▶</span>
+  </div>
+  <span class="music-label">Música</span>
+</div>
+
+<nav class="nav-dots" id="navDots" style="display:none;" aria-label="Navegación">
+  <div class="nav-dot active" onclick="scrollToSection('cover')" title="Portada"></div>
+  <div class="nav-dot" onclick="scrollToSection('datetime')" title="Fecha"></div>
+  <div class="nav-dot" onclick="scrollToSection('venue')" title="Lugar"></div>
+  <div class="nav-dot" onclick="scrollToSection('rsvp')" title="Confirmación"></div>
+  <div class="nav-dot" onclick="scrollToSection('gifts')" title="Regalos"></div>
+  <div class="nav-dot" onclick="scrollToSection('memories')" title="Recuerdos"></div>
+  <div class="nav-dot" onclick="scrollToSection('farewell')" title="Despedida"></div>
+</nav>
+
+<!-- =============== PORTADA =============== -->
+<section id="cover-screen">
+  <div class="cover-bg"></div>
+  <div class="stars" id="starsContainer"></div>
+
+  <div class="balloons">
+    <div class="balloon b1"><div class="balloon-body"></div><div class="balloon-string"></div></div>
+    <div class="balloon b2"><div class="balloon-body"></div><div class="balloon-string"></div></div>
+    <div class="balloon b3"><div class="balloon-body"></div><div class="balloon-string"></div></div>
+    <div class="balloon b4"><div class="balloon-body"></div><div class="balloon-string"></div></div>
+    <div class="balloon b5"><div class="balloon-body"></div><div class="balloon-string"></div></div>
+    <div class="balloon b6"><div class="balloon-body"></div><div class="balloon-string"></div></div>
+    <div class="balloon b7"><div class="balloon-body"></div><div class="balloon-string"></div></div>
+    <div class="balloon b8"><div class="balloon-body"></div><div class="balloon-string"></div></div>
+  </div>
+
+  <div class="cover-content">
+    <p class="cover-eyebrow">Una noche que no olvidarás</p>
+    <h1 class="cover-title shimmer-text">18 Años de Santy</h1>
+    <p class="cover-subtitle">¡Bienvenidos a mi invitación!</p>
+    <div class="divider-gold"></div>
+    <p class="cover-tagline">Los 18 marcan el comienzo de una nueva aventura.<br>Gracias por ser parte de este momento tan especial.</p>
+
+    <!-- COUNTDOWN -->
+    <div class="countdown-wrap" id="countdown">
+      <div class="cd-unit"><div class="cd-num" id="cd-days">000</div><div class="cd-label">Días</div></div>
+      <div class="cd-sep">:</div>
+      <div class="cd-unit"><div class="cd-num" id="cd-hours">00</div><div class="cd-label">Horas</div></div>
+      <div class="cd-sep">:</div>
+      <div class="cd-unit"><div class="cd-num" id="cd-mins">00</div><div class="cd-label">Min</div></div>
+      <div class="cd-sep">:</div>
+      <div class="cd-unit"><div class="cd-num" id="cd-secs">00</div><div class="cd-label">Seg</div></div>
+    </div>
+
+    <!-- INVITACIÓN 2 PERSONAS -->
+    <div style="text-align:center; margin-bottom:16px;">
+      <div class="invite-badge">
+        <span class="invite-badge-icon">🥂</span>
+        <span class="invite-badge-text">Invitación para</span>
+        <span class="invite-badge-num">2 personas</span>
+        <span class="invite-badge-icon">🥂</span>
+      </div>
+    </div>
+
+    <button class="btn btn-primary" onclick="enterInvitation()" style="font-size:13px;padding:14px 44px;letter-spacing:0.18em;">
+      Comenzar
+    </button>
+  </div>
+
+  <div class="scroll-indicator">
+    <span>Scroll</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- =============== MAIN CONTENT =============== -->
+<div id="main-content">
+
+  <!-- FECHA Y HORA -->
+  <section id="datetime">
+    <div class="section-deco-top"></div>
+    <!-- corner deco diamonds -->
+    <svg class="sec-deco" style="top:24px;left:24px;" width="20" height="20" viewBox="0 0 20 20"><polygon points="10,1 19,10 10,19 1,10" fill="none" stroke="rgba(212,175,55,0.5)" stroke-width="1"/></svg>
+    <svg class="sec-deco" style="top:24px;right:24px;" width="20" height="20" viewBox="0 0 20 20"><polygon points="10,1 19,10 10,19 1,10" fill="none" stroke="rgba(212,175,55,0.5)" stroke-width="1"/></svg>
+    <svg class="sec-deco" style="bottom:24px;left:24px;" width="16" height="16" viewBox="0 0 16 16"><polygon points="8,1 15,8 8,15 1,8" fill="rgba(192,192,192,0.15)" stroke="rgba(192,192,192,0.4)" stroke-width="1"/></svg>
+    <svg class="sec-deco" style="bottom:24px;right:24px;" width="16" height="16" viewBox="0 0 16 16"><polygon points="8,1 15,8 8,15 1,8" fill="rgba(192,192,192,0.15)" stroke="rgba(192,192,192,0.4)" stroke-width="1"/></svg>
+
+    <div class="section-inner reveal">
+      <p class="section-eyebrow">El gran momento</p>
+      <h2 class="section-title shimmer-text">Fecha &amp; Hora</h2>
+      <div class="divider-gold" style="margin-bottom:36px;"></div>
+
+      <div class="date-card">
+        <div class="date-corner tl"></div><div class="date-corner tr"></div>
+        <div class="date-corner bl"></div><div class="date-corner br"></div>
+        <div class="date-main">📅 Miércoles 12 de Agosto, 2026</div>
+        <div class="date-sub">Mendoza, Argentina</div>
+        <div class="time-display">
+          <div class="time-main shimmer-gold">21:00</div>
+          <div class="time-suffix" style="color:var(--silver-dim); font-size:14px; align-self:center; margin:0 4px;">a</div>
+          <div class="time-main shimmer-gold">02:00</div>
+          <div class="time-suffix">hs</div>
+        </div>
+        <button class="btn btn-outline" onclick="downloadCalendarInvite()">📆 Agendar en mi calendario</button>
+      </div>
+    </div>
+    <div class="section-deco-bottom"></div>
+  </section>
+
+  <!-- LUGAR -->
+  <section id="venue">
+    <div class="section-deco-top"></div>
+    <svg class="sec-deco" style="top:32px;left:50%;transform:translateX(-50%);" width="30" height="16" viewBox="0 0 30 16">
+      <line x1="0" y1="8" x2="8" y2="8" stroke="rgba(212,175,55,0.4)" stroke-width="1"/>
+      <polygon points="15,1 22,8 15,15 8,8" fill="none" stroke="rgba(212,175,55,0.5)" stroke-width="1"/>
+      <line x1="22" y1="8" x2="30" y2="8" stroke="rgba(212,175,55,0.4)" stroke-width="1"/>
+    </svg>
+    <!-- floating dots -->
+    <svg class="sec-deco" style="left:8%;top:40%;" width="4" height="4" viewBox="0 0 4 4"><circle cx="2" cy="2" r="2" fill="rgba(212,175,55,0.5)"/></svg>
+    <svg class="sec-deco" style="right:8%;top:55%;" width="4" height="4" viewBox="0 0 4 4"><circle cx="2" cy="2" r="2" fill="rgba(192,192,192,0.5)"/></svg>
+    <svg class="sec-deco" style="left:12%;bottom:35%;" width="6" height="6" viewBox="0 0 6 6"><polygon points="3,0 6,3 3,6 0,3" fill="rgba(212,175,55,0.4)"/></svg>
+    <svg class="sec-deco" style="right:12%;bottom:40%;" width="6" height="6" viewBox="0 0 6 6"><polygon points="3,0 6,3 3,6 0,3" fill="rgba(192,192,192,0.4)"/></svg>
+
+    <div class="section-inner reveal">
+      <p class="section-eyebrow">Nos encontramos en</p>
+      <h2 class="section-title shimmer-text">El Lugar</h2>
+      <div class="divider-gold" style="margin-bottom:36px;"></div>
+
+      <div class="venue-card">
+        <div class="venue-corner tl"></div><div class="venue-corner tr"></div>
+        <div class="venue-corner bl"></div><div class="venue-corner br"></div>
+        <div class="venue-name shimmer-gold">El Marquéz</div>
+        <div class="venue-address">
+          Adolfo Calle 1910<br>
+          Villa Nueva, Guaymallén<br>
+          Mendoza, Argentina
+        </div>
+        <a class="btn btn-outline"
+           href="https://www.google.com/maps/search/?api=1&query=Adolfo+Calle+1910+Villa+Nueva+Guaymallen+Mendoza"
+           target="_blank" rel="noopener">📍 Cómo llegar</a>
+      </div>
+    </div>
+    <div class="section-deco-bottom"></div>
+  </section>
+
+  <!-- RSVP -->
+  <section id="rsvp">
+    <div class="section-deco-top"></div>
+    <svg class="sec-deco" style="top:20px;left:20px;" width="24" height="24" viewBox="0 0 24 24">
+      <line x1="12" y1="0" x2="12" y2="24" stroke="rgba(192,192,192,0.35)" stroke-width="1"/>
+      <line x1="0" y1="12" x2="24" y2="12" stroke="rgba(192,192,192,0.35)" stroke-width="1"/>
+      <circle cx="12" cy="12" r="3" fill="none" stroke="rgba(212,175,55,0.5)" stroke-width="1"/>
+    </svg>
+    <svg class="sec-deco" style="top:20px;right:20px;" width="24" height="24" viewBox="0 0 24 24">
+      <line x1="12" y1="0" x2="12" y2="24" stroke="rgba(192,192,192,0.35)" stroke-width="1"/>
+      <line x1="0" y1="12" x2="24" y2="12" stroke="rgba(192,192,192,0.35)" stroke-width="1"/>
+      <circle cx="12" cy="12" r="3" fill="none" stroke="rgba(212,175,55,0.5)" stroke-width="1"/>
+    </svg>
+
+    <div class="section-inner reveal">
+      <p class="section-eyebrow">Tu respuesta importa</p>
+      <h2 class="section-title shimmer-text">Confirmación de Asistencia</h2>
+      <p class="section-text">¿Nos vemos el 12 de agosto? Hacémelo saber para poder recibirte como te merecés.</p>
+      <div style="text-align:center;">
+        <button class="btn btn-primary" onclick="toggleRSVP()">🎉 Confirmar asistencia</button>
+      </div>
+      <div class="rsvp-modal" id="rsvpModal">
+        <div id="rsvpForm">
+          <div class="rsvp-options">
+            <button class="rsvp-option" id="optYes" onclick="selectRSVP('yes')"><span class="opt-icon">✅</span>Sí, confirmo mi asistencia</button>
+            <button class="rsvp-option" id="optNo"  onclick="selectRSVP('no')"><span class="opt-icon">❌</span>No podré asistir</button>
+          </div>
+          <input class="rsvp-field" id="rsvpName" type="text" placeholder="Tu nombre y apellido" autocomplete="name">
+          <button class="btn btn-primary" onclick="submitRSVP()" style="width:100%;justify-content:center;">Enviar respuesta</button>
+        </div>
+        <div class="rsvp-confirmation" id="rsvpConfirm">
+          <span class="conf-icon" id="confIcon">✅</span>
+          <p class="conf-text" id="confText">¡Gracias! Te espero el 12 de agosto 🎊</p>
+          <p style="font-size:13px;color:var(--silver-dim);margin-top:12px;" id="confName"></p>
+        </div>
+      </div>
+    </div>
+    <div class="section-deco-bottom"></div>
+  </section>
+
+  <!-- REGALOS -->
+  <section id="gifts">
+    <div class="section-deco-top"></div>
+    <!-- ribbon-style deco -->
+    <svg class="sec-deco" style="top:28px;left:50%;transform:translateX(-50%);" width="120" height="12" viewBox="0 0 120 12">
+      <line x1="0" y1="6" x2="48" y2="6" stroke="rgba(212,175,55,0.3)" stroke-width="1"/>
+      <polygon points="60,0 68,6 60,12 52,6" fill="rgba(212,175,55,0.4)" stroke="rgba(212,175,55,0.6)" stroke-width="1"/>
+      <line x1="72" y1="6" x2="120" y2="6" stroke="rgba(212,175,55,0.3)" stroke-width="1"/>
+    </svg>
+    <svg class="sec-deco" style="bottom:28px;left:50%;transform:translateX(-50%);" width="80" height="10" viewBox="0 0 80 10">
+      <line x1="0" y1="5" x2="30" y2="5" stroke="rgba(192,192,192,0.2)" stroke-width="1"/>
+      <circle cx="40" cy="5" r="4" fill="none" stroke="rgba(192,192,192,0.35)" stroke-width="1"/>
+      <line x1="50" y1="5" x2="80" y2="5" stroke="rgba(192,192,192,0.2)" stroke-width="1"/>
+    </svg>
+
+    <div class="section-inner reveal">
+      <p class="section-eyebrow">Con todo mi cariño</p>
+      <h2 class="section-title shimmer-gold">Regalos</h2>
+      <p class="section-text">Tu presencia será mi mejor regalo. Pero si deseás obsequiarme algo más, aquí te dejo mis datos.</p>
+      <div style="text-align:center;">
+        <button class="btn btn-gold" onclick="toggleGifts()">🎁 Ver más</button>
+      </div>
+      <div class="gifts-reveal" id="giftsReveal">
+        <div class="gift-label">Alias</div>
+        <div class="gift-value shimmer-gold">santi.956</div>
+        <button class="gift-copy-btn" onclick="copyAlias()">📋 Copiar alias</button>
+        <div class="gift-divider"></div>
+        <div class="gift-label">Titular</div>
+        <div class="gift-value">Santiago Tomás Herrera Torres</div>
+      </div>
+    </div>
+    <div class="section-deco-bottom"></div>
+  </section>
+
+  <!-- RECUERDOS -->
+  <section id="memories">
+    <div class="section-deco-top"></div>
+    <svg class="sec-deco" style="left:6%;top:30%;" width="14" height="14" viewBox="0 0 14 14"><polygon points="7,0 14,7 7,14 0,7" fill="none" stroke="rgba(192,192,192,0.4)" stroke-width="1"/></svg>
+    <svg class="sec-deco" style="right:6%;top:45%;" width="10" height="10" viewBox="0 0 10 10"><polygon points="5,0 10,5 5,10 0,5" fill="rgba(212,175,55,0.25)" stroke="rgba(212,175,55,0.5)" stroke-width="1"/></svg>
+    <svg class="sec-deco" style="left:10%;bottom:30%;" width="6" height="6" viewBox="0 0 6 6"><circle cx="3" cy="3" r="3" fill="rgba(192,192,192,0.4)"/></svg>
+    <svg class="sec-deco" style="right:10%;bottom:35%;" width="6" height="6" viewBox="0 0 6 6"><circle cx="3" cy="3" r="3" fill="rgba(212,175,55,0.4)"/></svg>
+
+    <div class="section-inner reveal">
+      <p class="section-eyebrow">Compartí el momento</p>
+      <h2 class="section-title shimmer-text">Celebremos juntos este gran día</h2>
+      <div class="divider" style="margin-bottom:28px;"></div>
+
+      <div class="memories-card">
+        <p style="font-size:15px;font-weight:300;color:var(--silver-dim);line-height:1.8;margin-bottom:32px;">
+          Compartí tus fotos y videos para que podamos revivir juntos cada momento de esta noche inolvidable.
+        </p>
+        <a class="btn btn-outline"
+           href="mailto:santymesi208@gmail.com?subject=Fotos%20y%20videos%20de%20la%20fiesta"
+           title="Enviar fotos y videos por correo">
+          📸 Enviar fotos y videos
+        </a>
+      </div>
+    </div>
+    <div class="section-deco-bottom"></div>
+  </section>
+
+  <!-- DESPEDIDA -->
+  <section id="farewell">
+    <div class="cover-bg"></div>
+    <div class="stars" id="starsContainer2"></div>
+    <!-- large deco diamond -->
+    <svg class="sec-deco" style="left:50%;top:10%;transform:translateX(-50%);" width="40" height="40" viewBox="0 0 40 40">
+      <polygon points="20,2 38,20 20,38 2,20" fill="none" stroke="rgba(212,175,55,0.25)" stroke-width="1"/>
+      <polygon points="20,8 32,20 20,32 8,20" fill="none" stroke="rgba(192,192,192,0.2)" stroke-width="1"/>
+    </svg>
+    <svg class="sec-deco" style="left:50%;bottom:10%;transform:translateX(-50%);" width="24" height="24" viewBox="0 0 24 24">
+      <polygon points="12,1 23,12 12,23 1,12" fill="none" stroke="rgba(212,175,55,0.3)" stroke-width="1"/>
+    </svg>
+
+    <div class="farewell-content">
+      <div class="farewell-big shimmer-text">Te espero.</div>
+      <p class="farewell-msg">¡Te espero para vivir una noche inolvidable!<br>Tu presencia hará que este momento sea aún más especial.</p>
+      <div class="divider-gold"></div>
+      <div class="farewell-sig shimmer-gold">Santy</div>
+      <div class="farewell-age">18 Años · 12 de Agosto 2026</div>
+    </div>
+  </section>
+
+</div><!-- /main-content -->
+
+<script>
+// ===== AUDIO =====
+const AUDIO_URL = '';
+let audio = null, musicPlaying = false;
+function initAudio() {
+  if (!AUDIO_URL) return;
+  audio = new Audio(AUDIO_URL);
+  audio.loop = true; audio.volume = 0.4;
+  document.getElementById('musicPlayer').style.display = 'flex';
+  audio.play().then(() => { musicPlaying = true; updateMusicBtn(); }).catch(() => {});
+}
+function toggleMusic() {
+  if (!audio) return;
+  musicPlaying ? audio.pause() : audio.play();
+  musicPlaying = !musicPlaying;
+  updateMusicBtn();
+}
+function updateMusicBtn() {
+  const btn = document.getElementById('musicBtn');
+  document.getElementById('musicIcon').textContent = musicPlaying ? '⏸' : '▶';
+  btn.classList.toggle('playing', musicPlaying);
+}
+
+// ===== COUNTDOWN =====
+function updateCountdown() {
+  const event = new Date('2026-08-12T21:00:00-03:00');
+  const diff = event - new Date();
+  if (diff <= 0) {
+    document.getElementById('countdown').innerHTML = '<div style="font-family:\'Playfair Display\',serif;font-size:clamp(20px,4vw,32px);color:var(--silver);">¡Esta noche es la noche! 🎉</div>';
+    return;
+  }
+  const pad = (n,l=2) => String(Math.floor(n)).padStart(l,'0');
+  document.getElementById('cd-days').textContent  = pad(diff/86400000, 3);
+  document.getElementById('cd-hours').textContent = pad((diff%86400000)/3600000);
+  document.getElementById('cd-mins').textContent  = pad((diff%3600000)/60000);
+  document.getElementById('cd-secs').textContent  = pad((diff%60000)/1000);
+}
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+// ===== STARS (cover & farewell) =====
+function createStars(containerId, count) {
+  const c = document.getElementById(containerId);
+  if (!c) return;
+  for (let i = 0; i < count; i++) {
+    const s = document.createElement('div');
+    s.className = 'star';
+    s.style.left = Math.random() * 100 + '%';
+    s.style.top  = Math.random() * 100 + '%';
+    const isBig = Math.random() < 0.15;
+    const size  = (isBig ? Math.random() * 3 + 2 : Math.random() * 1.5 + 0.5) + 'px';
+    s.style.width = size; s.style.height = size;
+    const r = Math.random();
+    s.style.background = r < 0.5 ? '#FFFFFF' : r < 0.75 ? '#E8E8E8' : '#F0D060';
+    s.style.animationDuration = (Math.random() * 4 + 1.5) + 's';
+    s.style.animationDelay = (Math.random() * 5) + 's';
+    if (isBig) s.style.boxShadow = `0 0 ${Math.random()*4+2}px 1px rgba(255,255,255,0.6)`;
+    c.appendChild(s);
+  }
+}
+createStars('starsContainer', 90);
+createStars('starsContainer2', 110);
+
+// ===== PARTY DETAIL STARS (fixed overlay, all sections) =====
+function buildPartyCanvas() {
+  const canvas = document.getElementById('partyCanvas');
+  const W = window.innerWidth, H = window.innerHeight;
+
+  // Cross-sparkle stars — silver & gold mix
+  for (let i = 0; i < 28; i++) {
+    const el = document.createElement('div');
+    el.className = 'party-star cross';
+    const size = Math.random() * 10 + 6;
+    el.style.width = size + 'px';
+    el.style.height = size + 'px';
+    el.style.left = Math.random() * 100 + '%';
+    el.style.top  = Math.random() * 100 + '%';
+    el.style.color = Math.random() < 0.55 ? 'rgba(192,192,192,0.7)' : 'rgba(212,175,55,0.7)';
+    el.style.animationDuration = (Math.random() * 3 + 1.5) + 's';
+    el.style.animationDelay   = (Math.random() * 5) + 's';
+    canvas.appendChild(el);
+  }
+
+  // Glowing dot stars
+  for (let i = 0; i < 40; i++) {
+    const el = document.createElement('div');
+    el.className = 'party-star dot';
+    const size = Math.random() * 4 + 2;
+    el.style.width  = size + 'px'; el.style.height = size + 'px';
+    el.style.left   = Math.random() * 100 + '%';
+    el.style.top    = Math.random() * 100 + '%';
+    const r = Math.random();
+    if (r < 0.4) {
+      el.style.background = 'rgba(255,255,255,0.9)';
+    } else if (r < 0.7) {
+      el.style.background = 'rgba(212,175,55,0.85)';
+    } else {
+      el.style.background = 'rgba(192,192,192,0.8)';
+    }
+    const glowDur  = (Math.random() * 3 + 1) + 's';
+    const floatDur = (Math.random() * 4 + 2) + 's';
+    const glowDel  = (Math.random() * 6) + 's';
+    const floatDel = (Math.random() * 5) + 's';
+    el.style.animationDuration = `${glowDur}, ${floatDur}`;
+    el.style.animationDelay   = `${glowDel}, ${floatDel}`;
+    canvas.appendChild(el);
+  }
+
+  // Diamond sparkles
+  for (let i = 0; i < 18; i++) {
+    const el = document.createElement('div');
+    el.className = 'party-star diamond';
+    const size = Math.random() * 8 + 4;
+    el.style.left = Math.random() * 100 + '%';
+    el.style.top  = Math.random() * 100 + '%';
+    const isGold = Math.random() < 0.45;
+    el.innerHTML = `<svg width="${size}" height="${size}" viewBox="0 0 10 10"><polygon points="5,0 10,5 5,10 0,5" fill="${isGold ? 'rgba(212,175,55,0.6)' : 'rgba(192,192,192,0.55)'}" stroke="${isGold ? 'rgba(240,208,96,0.5)' : 'rgba(255,255,255,0.4)'}" stroke-width="0.5"/></svg>`;
+    el.style.animationDuration = (Math.random() * 4 + 2) + 's';
+    el.style.animationDelay   = (Math.random() * 5) + 's';
+    canvas.appendChild(el);
+  }
+
+  // Glitter floating pieces
+  for (let i = 0; i < 22; i++) {
+    const el = document.createElement('div');
+    el.className = 'glitter-piece' + (i % 2 === 0 ? ' drift' : '');
+    const size = Math.random() * 5 + 2;
+    el.style.width  = size + 'px';
+    el.style.height = size + 'px';
+    el.style.left   = Math.random() * 100 + '%';
+    el.style.top    = (Math.random() * 80 + 10) + '%';
+    el.style.borderRadius = Math.random() > 0.5 ? '50%' : '1px';
+    const r = Math.random();
+    el.style.background = r < 0.4 ? 'rgba(212,175,55,0.8)' : r < 0.7 ? 'rgba(192,192,192,0.7)' : 'rgba(255,255,255,0.9)';
+    el.style.animationDuration = (Math.random() * 5 + 3) + 's';
+    el.style.animationDelay   = (Math.random() * 8) + 's';
+    canvas.appendChild(el);
+  }
+}
+buildPartyCanvas();
+
+// ===== CONFETTI =====
+function createConfetti(burst) {
+  const c = document.getElementById('confettiContainer');
+  const colors = ['#C0C0C0','#E8E8E8','#D4AF37','#FFFFFF','#A8A8A8','#F0D060','#B8960C'];
+  const count = burst ? 80 : 16;
+  for (let i = 0; i < count; i++) {
+    const p = document.createElement('div');
+    p.className = 'confetti-piece';
+    p.style.background = colors[Math.floor(Math.random() * colors.length)];
+    p.style.left = (burst ? (Math.random() * 60 + 20) : Math.random() * 100) + '%';
+    p.style.animationDuration = (Math.random() * 4 + 3) + 's';
+    p.style.animationDelay = (Math.random() * (burst ? 0.5 : 10)) + 's';
+    const size = Math.random() * 6 + 4 + 'px';
+    p.style.width = size; p.style.height = size;
+    p.style.borderRadius = Math.random() > 0.5 ? '50%' : '2px';
+    c.appendChild(p);
+    setTimeout(() => p.remove(), burst ? 5500 : 16000);
+  }
+}
+setInterval(() => createConfetti(false), 4000);
+
+// ===== ENTER =====
+function enterInvitation() {
+  document.getElementById('cover-screen').style.display = 'none';
+  document.getElementById('main-content').style.display = 'block';
+  document.getElementById('navDots').style.display = 'flex';
+  document.getElementById('musicPlayer').style.display = AUDIO_URL ? 'flex' : 'none';
+  initAudio();
+  createConfetti(true);
+  setTimeout(() => document.getElementById('datetime').scrollIntoView({ behavior:'smooth' }), 100);
+  initScrollReveal();
+  initNavDots();
+}
+
+// ===== SCROLL REVEAL =====
+function initScrollReveal() {
+  const obs = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }), { threshold:0.1 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+}
+
+// ===== NAV DOTS =====
+function initNavDots() {
+  const sections = ['datetime','venue','rsvp','gifts','memories','farewell'];
+  const dots = document.querySelectorAll('.nav-dot');
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const idx = sections.indexOf(e.target.id);
+        if (idx >= 0) { dots.forEach(d => d.classList.remove('active')); dots[idx+1] && dots[idx+1].classList.add('active'); }
+      }
+    });
+  }, { threshold:0.5 });
+  sections.forEach(id => { const el = document.getElementById(id); if (el) obs.observe(el); });
+}
+function scrollToSection(id) { const el = document.getElementById(id); if (el) el.scrollIntoView({ behavior:'smooth' }); }
+
+// ===== CALENDAR =====
+function downloadCalendarInvite() {
+  const icsContent = `BEGIN:VCALENDAR\nVERSION:2.0\nCALSCALE:GREGORIAN\nMETHOD:PUBLISH\nBEGIN:VEVENT\nSUMMARY:18 Años de Santy\nDTSTART:20260812T210000\nDTEND:20260813T030000\nDESCRIPTION:Festejo de 18 años de Santiago - El Marquéz, Adolfo Calle 1910, Villa Nueva, Guaymallén, Mendoza\nLOCATION:Adolfo Calle 1910, Villa Nueva, Guaymallén, Mendoza, Argentina\nEND:VEVENT\nEND:VCALENDAR`;
+  const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(blob);
+  link.download = '18-anos-de-santy.ics';
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+  URL.revokeObjectURL(link.href);
+}
+
+// ===== RSVP =====
+let rsvpVisible = false, rsvpChoice = null;
+function toggleRSVP() { rsvpVisible = !rsvpVisible; document.getElementById('rsvpModal').classList.toggle('active', rsvpVisible); }
+function selectRSVP(choice) {
+  rsvpChoice = choice;
+  document.getElementById('optYes').classList.toggle('selected', choice === 'yes');
+  document.getElementById('optNo').classList.toggle('selected', choice === 'no');
+}
+function submitRSVP() {
+  const name=document.getElementById("rsvpName").value.trim();
+  if(!name||!rsvpChoice)return;
+  fetch("https://formsubmit.co/ajax/santymesi208@gmail.com",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({name:name,message:rsvpChoice==="yes"?"Sí":"No",_subject:"Nueva confirmación - 18 de Santy",_captcha:"false"})}).catch(()=>{}).finally(()=>{document.getElementById("rsvpForm").style.display="none";document.getElementById("rsvpConfirm").classList.add("active");document.getElementById("confName").textContent=name; const confIcon = document.getElementById("confIcon"); const confText = document.getElementById("confText"); if(rsvpChoice==="yes"){confIcon.textContent="🥳";confText.textContent="¡Genial! Te espero el 12 de agosto 🎉";}else{confIcon.textContent="💛";confText.textContent="Lástima que no puedas estar. ¡Gracias por avisar!";}});
+}
+
+// ===== GIFTS =====
+let giftsVisible = false;
+function toggleGifts() { giftsVisible = !giftsVisible; document.getElementById('giftsReveal').classList.toggle('active', giftsVisible); }
+function copyAlias() {
+  navigator.clipboard.writeText('santi.956').then(() => {
+    const btn = document.querySelector('.gift-copy-btn');
+    btn.textContent = '✅ ¡Copiado!';
+    setTimeout(() => { btn.innerHTML = '📋 Copiar alias'; }, 2000);
+  }).catch(() => alert('Alias: santi.956'));
+}
+</script>
+</body>
+</html>
